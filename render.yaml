@@ -2,7 +2,7 @@ services:
   - type: worker
     name: gold-nicks
     runtime: python
-    plan: free
+    plan: 0.5c-512mb
     region: frankfurt
     buildCommand: pip install -r requirements.txt
     startCommand: python bot.py
